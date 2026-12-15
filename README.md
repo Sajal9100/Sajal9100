@@ -1,30 +1,82 @@
-![logo](https://github.com/Sajal9100/Sajal9100/blob/main/Black%20and%20Yellow%20Web%20Developer%20LinkedIn%20Banner.png)
+![Sajal Singh · Mobile app developer · React Native, TypeScript, Node.js, and PostgreSQL](./assets/skyline.png)
 
-<h1 align="center">Hi 👋, Myself Sajal Singh</h1>
-<h3 align="center">A passionate Mobile app developer from India</h3>
-
-<img align="right" alt = "coding" width="400"
-src= 'https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif'>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sajal9100&label=Profile%20views&color=0e75b6&style=flat" alt="sajal9100" /> </p>
-
-- 🌱 I’m currently learning **React native and Java-script**
-
-- 📫 How to reach me **sajalsingh9100@gmail.com**
-
-- ⚡ Fun fact **I,m a programmer,I write code,No, I will not fix your computer.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/sajal-singh-csefresher/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sajal singh" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/sajal_2301" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="sajal_2301" height="30" width="40" /></a>
+<p align="center">
+  <img src="./assets/role.png" height="25" alt="Role — Mobile developer">
+  <img src="./assets/focus.png" height="25" alt="Focus — App security">
+  <img src="./assets/location.png" height="25" alt="Based in Shahdol, India">
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sajal-singh-csefresher/"><img src="./assets/linkedin.png" height="25" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/Sajal9100?tab=repositories"><img src="./assets/github.png" height="25" alt="Browse my GitHub repositories"></a>
+  <a href="https://leetcode.com/u/sajal_2301/"><img src="./assets/leetcode.png" height="25" alt="My LeetCode profile"></a>
+  <a href="mailto:sajalsingh9100@gmail.com"><img src="./assets/email.png" height="25" alt="Email Sajal Singh"></a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sajal9100&show_icons=true&locale=en&layout=compact" alt="sajal9100" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sajal9100&show_icons=true&locale=en" alt="sajal9100" /></p>
+## ✦ About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sajal9100&" alt="sajal9100" /></p>
+I’m **Sajal Singh**, a mobile developer from **Shahdol, India**. I build cross-platform apps with **React Native** and **TypeScript** and write the **Node.js** services behind them.
+
+I care about what people see before they tap **Allow**. In [MobileDesk](https://github.com/Sajal9100/Mobile_Desk), I’m prototyping a screen-sharing flow that shows who wants to connect and keeps **Stop sharing** in view.
+
+I also built a small [SQL injection lab](https://github.com/Sajal9100/sandbox-web) that uses sample data to show how parameterized queries keep user input separate from SQL.
+
+## 🛠️ Tech Stack
+
+### Languages & Markup
+
+<img src="./assets/languages.png" width="340" alt="TypeScript, JavaScript, Python, Java, C++, and HTML5">
+
+**Programming** &nbsp; `TypeScript` · `JavaScript` · `Python` · `Java` · `C++`  
+**Markup** &nbsp; `HTML5`
+
+### Frameworks & Developer Tools
+
+<img src="./assets/tools.png" width="340" alt="React Native, Node.js, PostgreSQL, Docker, Git, and GitHub">
+
+**Mobile & backend** &nbsp; `React Native` · `Node.js` · `Express` · `NestJS`  
+**Data & tools** &nbsp; `PostgreSQL` · `Redis` · `Docker` · `Git` · `GitHub`
+
+### Technical Foundations
+
+`Mobile permissions` · `REST APIs` · `SQL` · `Background jobs` · `Real-time messaging`
+
+## 📂 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/Sajal9100/Mobile_Desk"><img src="./assets/mobiledesk.png" width="344" alt="MobileDesk — Android remote support prototype. View the repository."></a>
+  <a href="https://github.com/Sajal9100/Mail_App"><img src="./assets/slog-mail.png" width="344" alt="Slog Mail — Mobile email for teams. View the repository."></a>
+</p>
+
+<details>
+<summary><strong>✦ MobileDesk — Features and technical highlights</strong></summary>
+
+[MobileDesk](https://github.com/Sajal9100/Mobile_Desk) is an Android remote support prototype built with React Native and TypeScript.
+
+- The [request screen](https://github.com/Sajal9100/Mobile_Desk/blob/main/RemoteAccessApp/src/screens/IncomingRequestScreen.tsx) shows the requester’s name and device. A two-second countdown gives you time to read the prompt before you can accept.
+- The [sharing screen](https://github.com/Sajal9100/Mobile_Desk/blob/main/RemoteAccessApp/src/screens/SharingActiveScreen.tsx) shows who can see your screen and keeps a stop button visible.
+- The [NestJS server](https://github.com/Sajal9100/Mobile_Desk/tree/main/Server) includes health checks and a foundation for real-time sessions. The sharing screens currently use mock data.
+
+</details>
+
+<details>
+<summary><strong>✦ Slog Mail — Features and technical highlights</strong></summary>
+
+[Slog Mail](https://github.com/Sajal9100/Mail_App) pairs a React Native email client with a self-hosted Node.js and Express server.
+
+- The [directory](https://github.com/Sajal9100/Mail_App/blob/main/Slog_Mail/src/screens/DirectoryScreen.tsx) lets you look up contacts by name or email and search groups by name.
+- The [mobile app](https://github.com/Sajal9100/Mail_App/tree/main/Slog_Mail/src/screens) includes inbox, message, and compose screens.
+- The [server](https://github.com/Sajal9100/Mail_App/tree/main/Slog_Mail_Server) uses PostgreSQL for messages, MinIO for attachments, and BullMQ for background jobs.
+
+</details>
+
+<details>
+<summary><strong>✦ GitHub stats</strong></summary>
+
+![Languages used in my public repositories](https://github-readme-stats.vercel.app/api/top-langs?username=sajal9100&show_icons=true&locale=en&layout=compact)
+
+![My GitHub contribution streak](https://github-readme-streak-stats.herokuapp.com/?user=sajal9100&)
+
+</details>
